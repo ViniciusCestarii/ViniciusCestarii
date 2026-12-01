@@ -2,6 +2,6 @@
 
 ## Vinicius Cestari
 
-### Vinteum Fellow | Full Stack Engineer | Contributing to Bitcoin open-source projects
+### Vinteum Grantee | Full Stack Engineer | Contributing to Bitcoin open-source projects
 
 </samp>
